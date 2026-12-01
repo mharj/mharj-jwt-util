@@ -206,8 +206,8 @@ importers:
         specifier: ^11.3.1
         version: 11.3.4(supports-color@7.2.0)
       googleapis:
-        specifier: ^181.0.0
-        version: 181.0.0(supports-color@7.2.0)
+        specifier: ^190.0.0
+        version: 190.0.0(supports-color@7.2.0)
       jsonwebtoken:
         specifier: ^9.0.3
         version: 9.0.3
@@ -927,8 +927,8 @@ packages:
     resolution: {integrity: sha512-wtv/e7JYgmtpIPcSez2EFD/Wx49DPsRX2rj15D7hTwc7tDsP82dcwoX/I4+zE38mu6S9PcghizzzADLf+ZMunA==}
     engines: {node: '>=22'}
 
-  googleapis@181.0.0:
-    resolution: {integrity: sha512-fCzsqaVjA5FrA9DdXn4WlnmnLUvqjWx0JGZzcHbSC9iMfb8PK1lTxsvYpnaRf0j4b6usfKlW+YHSKjHnkgqmjQ==}
+  googleapis@190.0.0:
+    resolution: {integrity: sha512-/1dTKpv9epj6RPMsrlKdyNtby1flh+d39rCWYCU+6bY4RHgZUPYB+B9cRKYsBqqTWyfBkHum0NCthIWJROcUjw==}
     engines: {node: '>=22.0.0'}
 
   gopd@1.2.0:
@@ -2025,7 +2025,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  googleapis@181.0.0(supports-color@7.2.0):
+  googleapis@190.0.0(supports-color@7.2.0):
     dependencies:
       google-auth-library: 11.3.4(supports-color@7.2.0)
       googleapis-common: 9.3.1(supports-color@7.2.0)
